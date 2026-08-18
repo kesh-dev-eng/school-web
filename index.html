@@ -5,19 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AtlasUI Academy · Premier World Prep & STEM School</title>
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
         rel="stylesheet">
-    <!-- Font Awesome 6 Pro / Free CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- AOS CSS -->
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
     <style>
-        /* ==================== DESIGN SYSTEM & TOKENS ==================== */
         :root {
             --primary: #0f2c59;
             --primary-light: #1e3a8a;
@@ -57,7 +53,6 @@
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
-        /* RESET & BASE */
         * {
             margin: 0;
             padding: 0;
@@ -98,7 +93,6 @@
             outline: none;
         }
 
-        /* CUSTOM SCROLLBAR */
         ::-webkit-scrollbar {
             width: 10px;
         }
@@ -116,7 +110,6 @@
             background: var(--accent);
         }
 
-        /* ==================== ANNOUNCEMENT TICKER ==================== */
         .top-ticker {
             background: linear-gradient(90deg, #071938, #1e3a8a, #0f2c59);
             color: var(--text-white);
@@ -167,7 +160,6 @@
             color: var(--accent);
         }
 
-        /* ==================== NAVIGATION BAR ==================== */
         .navbar {
             position: sticky;
             top: 0;
@@ -260,7 +252,6 @@
             gap: 12px;
         }
 
-        /* BUTTONS */
         .btn {
             padding: 0.65rem 1.4rem;
             border-radius: var(--radius-full);
@@ -313,7 +304,6 @@
             background: none;
         }
 
-        /* ==================== HERO SECTION ==================== */
         .hero {
             position: relative;
             min-height: 85vh;
@@ -325,7 +315,6 @@
             padding: 4rem 5%;
         }
 
-        /* HERO BACKGROUND SLIDER */
         .hero-bg-slider {
             position: absolute;
             inset: 0;
@@ -358,7 +347,6 @@
             z-index: 3;
         }
 
-        /* SLIDER DOTS */
         .hero-dots {
             position: absolute;
             bottom: 24px;
@@ -452,7 +440,6 @@
             margin-top: 2px;
         }
 
-        /* ==================== SECTION LAYOUTS ==================== */
         section {
             padding: 5rem 5%;
         }
@@ -484,7 +471,6 @@
             font-size: 1.05rem;
         }
 
-        /* ==================== PRINCIPAL'S WELCOME ==================== */
         .welcome-grid {
             display: grid;
             grid-template-columns: 0.9fr 1.1fr;
@@ -575,7 +561,6 @@
             margin-bottom: 0;
         }
 
-        /* ==================== ACADEMICS TABS ==================== */
         .academics-section {
             background: #f1f5f9;
         }
@@ -674,7 +659,6 @@
             border-radius: var(--radius-sm);
         }
 
-        /* ==================== FACILITIES GALLERY ==================== */
         .facilities-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
@@ -724,7 +708,6 @@
             color: #cbd5e1;
         }
 
-        /* ==================== STUDENT PORTAL DEMO WIDGET ==================== */
         .portal-demo-section {
             background: var(--bg-dark);
             color: white;
@@ -823,7 +806,6 @@
             color: #fbbf24;
         }
 
-        /* ==================== TUITION CALCULATOR ==================== */
         .calc-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -889,7 +871,6 @@
             padding-top: 1rem;
         }
 
-        /* ==================== EVENTS & NEWS ==================== */
         .events-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -940,7 +921,6 @@
             margin-bottom: 12px;
         }
 
-        /* ==================== TESTIMONIALS ==================== */
         .testi-section {
             background: linear-gradient(135deg, #071938, #1e3a8a);
             color: white;
@@ -992,7 +972,6 @@
             color: var(--primary-dark);
         }
 
-        /* ==================== FAQ ACCORDION ==================== */
         .faq-wrap {
             max-width: 850px;
             margin: 0 auto;
@@ -1032,7 +1011,6 @@
             transform: rotate(180deg);
         }
 
-        /* ==================== MODAL STYLING ==================== */
         .modal-backdrop {
             position: fixed;
             inset: 0;
@@ -1091,7 +1069,6 @@
             }
         }
 
-        /* ==================== FOOTER ==================== */
         footer {
             background: var(--bg-dark);
             color: white;
@@ -1167,7 +1144,6 @@
             font-size: 0.88rem;
         }
 
-        /* RESPONSIVE */
         @media (max-width: 992px) {
 
             .hero-grid,
@@ -1216,7 +1192,6 @@
             }
         }
 
-        /* PRELOADER OVERLAY */
         #preloader {
             position: fixed;
             inset: 0;
@@ -1235,7 +1210,6 @@
             pointer-events: none;
         }
 
-        /* Book loader by Nawsome */
         .loader {
             --background: linear-gradient(135deg, #06b6d4, #1e3a8a);
             --shadow: rgba(6, 182, 212, 0.3);
@@ -1438,7 +1412,6 @@
 
 <body>
 
-    <!-- PRELOADER OVERLAY -->
     <div id="preloader">
         <div class="loader">
             <div>
@@ -1484,7 +1457,6 @@
         </div>
     </div>
 
-    <!-- ANNOUNCEMENT TICKER -->
     <div class="top-ticker">
         <div class="ticker-content">
             <span class="ticker-badge">Admissions 2026</span>
@@ -1498,7 +1470,6 @@
         </div>
     </div>
 
-    <!-- MAIN NAVBAR -->
     <nav class="navbar">
         <div class="brand">
             <div class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
@@ -1524,9 +1495,7 @@
         </div>
     </nav>
 
-    <!-- HERO SECTION -->
     <section class="hero" id="hero">
-        <!-- BACKGROUND SLIDING IMAGES -->
         <div class="hero-bg-slider">
             <div class="hero-slide active"
                 style="background-image: url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=80');">
@@ -1587,7 +1556,6 @@
 
         </div>
 
-        <!-- HERO SLIDE DOTS -->
         <div class="hero-dots" id="heroDots">
             <span class="hero-dot active" onclick="setHeroSlide(0)"></span>
             <span class="hero-dot" onclick="setHeroSlide(1)"></span>
@@ -1597,7 +1565,6 @@
         </div>
     </section>
 
-    <!-- PRINCIPAL'S WELCOME -->
     <section id="welcome">
         <div class="welcome-grid">
             <div class="welcome-img-wrap" data-aos="fade-right" data-aos-duration="1000">
@@ -1643,7 +1610,6 @@
         </div>
     </section>
 
-    <!-- ACADEMICS TABS SECTION -->
     <section class="academics-section" id="academics">
         <div class="section-header" data-aos="fade-up">
             <span class="section-tag">Educational Pathways</span>
@@ -1661,7 +1627,6 @@
         </div>
 
         <div class="program-cards-grid" id="programGrid">
-            <!-- Program 1 -->
             <div class="program-card" data-cat="primary" data-aos="fade-up" data-aos-delay="100">
                 <div>
                     <div class="program-icon"><i class="fa-solid fa-shapes"></i></div>
@@ -1678,7 +1643,6 @@
                     Primary</button>
             </div>
 
-            <!-- Program 2 -->
             <div class="program-card" data-cat="middle" data-aos="fade-up" data-aos-delay="200">
                 <div>
                     <div class="program-icon"><i class="fa-solid fa-compass-drafting"></i></div>
@@ -1695,7 +1659,6 @@
                     Middle</button>
             </div>
 
-            <!-- Program 3 -->
             <div class="program-card" data-cat="high" data-aos="fade-up" data-aos-delay="300">
                 <div>
                     <div class="program-icon"><i class="fa-solid fa-graduation-cap"></i></div>
@@ -1712,7 +1675,6 @@
                     Track</button>
             </div>
 
-            <!-- Program 4 -->
             <div class="program-card" data-cat="stem" data-aos="fade-up" data-aos-delay="400">
                 <div>
                     <div class="program-icon"><i class="fa-solid fa-atom"></i></div>
@@ -1731,7 +1693,6 @@
         </div>
     </section>
 
-    <!-- CAMPUS FACILITIES & GALLERY -->
     <section id="facilities">
         <div class="section-header" data-aos="fade-up">
             <span class="section-tag">World-Class Infrastructure</span>
@@ -1769,7 +1730,6 @@
         </div>
     </section>
 
-    <!-- STUDENT PORTAL INTERACTIVE DEMO -->
     <section class="portal-demo-section" id="portal">
         <div class="section-header" data-aos="fade-up">
             <span class="section-tag" style="color:var(--accent);">Digital Ecosystem</span>
@@ -1837,7 +1797,6 @@
         </div>
     </section>
 
-    <!-- TUITION & ADMISSIONS CALCULATOR -->
     <section id="tuition">
         <div class="section-header" data-aos="fade-up">
             <span class="section-tag">Transparent Admissions</span>
@@ -1905,7 +1864,6 @@
         </div>
     </section>
 
-    <!-- EVENTS & NEWS -->
     <section class="academics-section" id="events">
         <div class="section-header" data-aos="fade-up">
             <span class="section-tag">Campus Life & Updates</span>
@@ -1955,7 +1913,6 @@
         </div>
     </section>
 
-    <!-- TESTIMONIALS -->
     <section class="testi-section">
         <div class="section-header" data-aos="fade-up">
             <span class="section-tag" style="color:var(--cyan);">Community Voices</span>
@@ -1995,7 +1952,6 @@
         </div>
     </section>
 
-    <!-- FAQ ACCORDION -->
     <section id="faq">
         <div class="section-header" data-aos="fade-up">
             <span class="section-tag">Frequently Asked Questions</span>
@@ -2038,7 +1994,6 @@
         </div>
     </section>
 
-    <!-- MODAL: APPLY NOW FORM -->
     <div class="modal-backdrop" id="applyModal">
         <div class="modal-box">
             <div class="modal-close" onclick="closeModal('applyModal')"><i class="fa-solid fa-xmark"></i></div>
@@ -2074,7 +2029,6 @@
         </div>
     </div>
 
-    <!-- MODAL: PORTAL LOGIN -->
     <div class="modal-backdrop" id="portalModal">
         <div class="modal-box">
             <div class="modal-close" onclick="closeModal('portalModal')"><i class="fa-solid fa-xmark"></i></div>
@@ -2098,7 +2052,6 @@
         </div>
     </div>
 
-    <!-- MODAL: VIRTUAL TOUR -->
     <div class="modal-backdrop" id="tourModal">
         <div class="modal-box" style="max-width:800px;">
             <div class="modal-close" onclick="closeModal('tourModal')"><i class="fa-solid fa-xmark"></i></div>
@@ -2116,7 +2069,6 @@
         </div>
     </div>
 
-    <!-- FOOTER -->
     <footer>
         <div class="footer-grid">
             <div class="footer-brand">
@@ -2173,7 +2125,6 @@
         </div>
     </footer>
 
-    <!-- INTERACTIVE JAVASCRIPT -->
     <script>
         // Calculate Tuition
         function calculateTuition() {
@@ -2192,7 +2143,6 @@
             document.getElementById('monthlyPrice').innerText = '$' + Math.round(monthly).toLocaleString();
         }
 
-        // Academic Tab Switcher
         function switchTab(btn, category) {
             document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
@@ -2207,7 +2157,6 @@
             });
         }
 
-        // Portal Tab Switcher Demo
         function switchPortalTab(btn, tab) {
             const navBtns = btn.parentElement.querySelectorAll('button');
             navBtns.forEach(b => b.classList.remove('active'));
@@ -2241,12 +2190,10 @@
             }
         }
 
-        // FAQ Toggle
         function toggleFaq(element) {
             element.classList.toggle('active');
         }
 
-        // Modal Handlers
         function openModal(id) {
             document.getElementById(id).style.display = 'flex';
         }
@@ -2266,10 +2213,8 @@
             closeModal('portalModal');
         }
 
-        // Initial Calculation
         calculateTuition();
 
-        // Hero Background Image Slider
         let currentHeroSlide = 0;
         const heroSlides = document.querySelectorAll('.hero-slide');
         const heroDots = document.querySelectorAll('.hero-dot');
@@ -2291,7 +2236,6 @@
             }
         }, 5000);
 
-        // Mobile Navigation Toggle
         const mobileToggle = document.querySelector('.mobile-toggle');
         const navLinks = document.querySelector('.nav-links');
         if (mobileToggle && navLinks) {
@@ -2300,7 +2244,6 @@
             });
         }
 
-        // Preloader Fade Out
         window.addEventListener('load', () => {
             const preloader = document.getElementById('preloader');
             setTimeout(() => {

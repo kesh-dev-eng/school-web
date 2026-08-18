@@ -4,11 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student & Parent Portal · AtlasUI Academy</title>
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
     <style>
@@ -47,7 +45,6 @@
         * { margin:0; padding:0; box-sizing:border-box; }
         body { font-family: var(--font-body); background: var(--bg-body); color: var(--text-main); display: flex; min-height: 100vh; }
 
-        /* SIDEBAR */
         .sidebar {
             width: 270px;
             background: var(--bg-sidebar);
@@ -107,7 +104,6 @@
             object-fit: cover; border: 2px solid var(--accent);
         }
 
-        /* MAIN CONTENT WRAPPER */
         .main-wrapper {
             margin-left: 270px;
             flex: 1;
@@ -116,7 +112,6 @@
             min-width: 0;
         }
 
-        /* TOP HEADER BAR */
         .topbar {
             background: white;
             padding: 1.2rem 2.5rem;
@@ -149,10 +144,8 @@
         }
         .btn-back-home:hover { background: var(--primary); color: white; }
 
-        /* CONTENT CONTAINER */
         .content-container { padding: 2.5rem; }
 
-        /* WELCOME BANNER */
         .welcome-banner {
             background: linear-gradient(135deg, var(--primary), var(--primary-light));
             color: white; border-radius: var(--radius-lg);
@@ -171,14 +164,12 @@
         .stat-badge h4 { font-size: 1.5rem; color: var(--accent); }
         .stat-badge span { font-size: 0.78rem; color: #cbd5e1; text-transform: uppercase; }
 
-        /* DASHBOARD GRID */
         .dashboard-grid {
             display: grid;
             grid-template-columns: 2fr 1fr;
             gap: 2rem;
         }
 
-        /* CARDS */
         .card {
             background: white; border-radius: var(--radius-lg);
             padding: 1.8rem; border: 1px solid var(--border-color);
@@ -191,7 +182,6 @@
         .card-header h3 { font-size: 1.3rem; color: var(--primary); display: flex; align-items: center; gap: 10px; }
         .card-header a { color: var(--cyan); font-weight: 700; font-size: 0.88rem; text-decoration: none; }
 
-        /* TABLE */
         .portal-table { width: 100%; border-collapse: collapse; text-align: left; }
         .portal-table th, .portal-table td { padding: 14px 16px; border-bottom: 1px solid var(--border-color); }
         .portal-table th { font-size: 0.82rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
@@ -202,7 +192,6 @@
         .gp-a { background: #dcfce7; color: #15803d; }
         .gp-b { background: #fef3c7; color: #b45309; }
 
-        /* TIMETABLE */
         .timeline { display: flex; flex-direction: column; gap: 14px; }
         .timeline-item {
             display: flex; gap: 16px; align-items: center;
@@ -213,7 +202,6 @@
         .subject-title { font-weight: 700; color: var(--primary); font-size: 0.98rem; }
         .subject-room { font-size: 0.82rem; color: var(--text-muted); }
 
-        /* BUS TRACKER MOCK */
         .bus-card {
             background: linear-gradient(135deg, #071938, #1e3a8a);
             color: white; border-radius: var(--radius-lg); padding: 1.8rem;
@@ -228,7 +216,6 @@
             color: var(--primary-dark); font-size: 1.4rem;
         }
 
-        /* MODAL BACKDROP */
         .modal-backdrop {
             position: fixed; inset: 0; background: rgba(7, 25, 56, 0.75);
             backdrop-filter: blur(6px); z-index: 1000; display: none;
@@ -256,7 +243,6 @@
         }
         .btn-submit:hover { background: var(--primary-light); }
 
-        /* RESPONSIVE */
         @media (max-width: 992px) {
             .sidebar { display: none; }
             .main-wrapper { margin-left: 0; }
@@ -266,7 +252,6 @@
 </head>
 <body>
 
-    <!-- SIDEBAR NAVIGATION -->
     <aside class="sidebar">
         <div>
             <div class="sidebar-brand">
@@ -301,10 +286,8 @@
         </div>
     </aside>
 
-    <!-- MAIN WRAPPER -->
     <div class="main-wrapper">
         
-        <!-- TOPBAR -->
         <header class="topbar">
             <div class="topbar-title">
                 <h2>Portal Dashboard</h2>
@@ -323,10 +306,8 @@
             </div>
         </header>
 
-        <!-- CONTENT CONTAINER -->
         <main class="content-container">
 
-            <!-- WELCOME BANNER -->
             <div class="welcome-banner">
                 <div class="banner-info">
                     <h2>Welcome back, Sophia! 👋</h2>
@@ -349,12 +330,9 @@
                 </div>
             </div>
 
-            <!-- DASHBOARD GRID -->
             <div class="dashboard-grid">
 
-                <!-- LEFT COLUMN -->
                 <div>
-                    <!-- GRADES SUMMARY CARD -->
                     <div class="card" id="grades">
                         <div class="card-header">
                             <h3><i class="fa-solid fa-award" style="color:var(--accent);"></i> Current Academic Coursework</h3>
@@ -404,7 +382,6 @@
                         </table>
                     </div>
 
-                    <!-- UPCOMING ASSIGNMENTS -->
                     <div class="card">
                         <div class="card-header">
                             <h3><i class="fa-solid fa-list-check" style="color:var(--cyan);"></i> Upcoming Assignments & Submissions</h3>
@@ -430,9 +407,9 @@
                     </div>
                 </div>
 
-                <!-- RIGHT COLUMN -->
+                </div>
+
                 <div>
-                    <!-- TODAY'S SCHEDULE -->
                     <div class="card" id="schedule">
                         <div class="card-header">
                             <h3><i class="fa-solid fa-clock" style="color:var(--primary);"></i> Today's Schedule</h3>
@@ -473,7 +450,6 @@
                         </div>
                     </div>
 
-                    <!-- LIVE BUS TRACKING MOCK -->
                     <div class="bus-card" id="bus">
                         <h3 style="font-size:1.15rem; color:var(--accent);"><i class="fa-solid fa-bus"></i> Express Bus Route #7</h3>
                         <p style="font-size:0.85rem; color:#cbd5e1; margin-top:4px;">Live GPS Tracking & Route Status</p>
@@ -495,7 +471,6 @@
         </main>
     </div>
 
-    <!-- MODAL: MESSAGE TEACHER -->
     <div class="modal-backdrop" id="msgModal">
         <div class="modal-box">
             <div class="modal-close" onclick="closeModal('msgModal')"><i class="fa-solid fa-xmark"></i></div>
@@ -523,7 +498,6 @@
         </div>
     </div>
 
-    <!-- MODAL: UPLOAD ASSIGNMENT -->
     <div class="modal-backdrop" id="uploadModal">
         <div class="modal-box">
             <div class="modal-close" onclick="closeModal('uploadModal')"><i class="fa-solid fa-xmark"></i></div>

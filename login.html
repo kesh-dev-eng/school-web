@@ -4,11 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portal Login · AtlasUI Academy</title>
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <style>
@@ -46,7 +44,6 @@
             overflow-x: hidden;
         }
 
-        /* BACKGROUND PATTERN */
         .bg-pattern {
             position: absolute; inset:0;
             background-image: 
@@ -57,7 +54,6 @@
             opacity: 0.5;
         }
 
-        /* SPLIT LOGIN CONTAINER */
         .login-card {
             position: relative; z-index: 10;
             background: white;
@@ -68,7 +64,6 @@
             overflow: hidden;
         }
 
-        /* LEFT VISUAL PANEL */
         .login-visual {
             background: linear-gradient(135deg, var(--primary-dark), var(--primary));
             color: white; padding: 3rem;
@@ -98,14 +93,12 @@
             border: 1px solid rgba(255,255,255,0.12);
         }
 
-        /* RIGHT FORM PANEL */
         .login-form-wrap {
             padding: 3rem; display: flex; flex-direction: column; justify-content: center;
         }
         .form-header h2 { font-size: 1.8rem; color: var(--primary); margin-bottom: 4px; }
         .form-header p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.8rem; }
 
-        /* ROLE TABS */
         .role-tabs {
             display: flex; gap: 6px; background: #f1f5f9; padding: 4px;
             border-radius: var(--radius-md); margin-bottom: 1.8rem;
@@ -150,20 +143,6 @@
             transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 44, 89, 0.4);
         }
 
-        /* DEMO QUICK FILL BUTTONS */
-        .demo-fill-box {
-            margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e2e8f0;
-            text-align: center;
-        }
-        .demo-fill-box p { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px; font-weight: 600; }
-        .demo-btns { display: flex; gap: 8px; justify-content: center; }
-        .demo-btn {
-            background: #f1f5f9; color: var(--primary); border: 1px solid #cbd5e1;
-            padding: 6px 12px; border-radius: var(--radius-full); font-size: 0.78rem; font-weight: 700;
-            cursor: pointer; transition: var(--transition);
-        }
-        .demo-btn:hover { background: var(--primary); color: white; border-color: var(--primary); }
-
         .back-home {
             display: inline-flex; align-items: center; gap: 6px;
             color: white; text-decoration: none; font-weight: 700; font-size: 0.9rem;
@@ -187,7 +166,6 @@
     <a href="index.html" class="back-home"><i class="fa-solid fa-arrow-left"></i> Back to Main Website</a>
 
     <div class="login-card">
-        <!-- LEFT VISUAL PANEL -->
         <div class="login-visual">
             <div class="visual-brand">
                 <div class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
@@ -213,7 +191,6 @@
             </div>
         </div>
 
-        <!-- RIGHT LOGIN FORM -->
         <div class="login-form-wrap">
             <div class="form-header">
                 <h2>Portal Sign In</h2>
@@ -253,13 +230,7 @@
                 <button type="submit" class="btn-login"><i class="fa-solid fa-right-to-bracket"></i> Sign In to Portal</button>
             </form>
 
-            <div class="demo-fill-box">
-                <p>⚡ Quick Demo Fill:</p>
-                <div class="demo-btns">
-                    <button class="demo-btn" onclick="fillDemo('STU-9482', 'student')">Demo Student</button>
-                    <button class="demo-btn" onclick="fillDemo('PARENT-4820', 'parent')">Demo Parent</button>
-                </div>
-            </div>
+
         </div>
     </div>
 
@@ -274,16 +245,8 @@
             else if (role === 'faculty') label.innerText = 'Faculty ID / Employee Code';
         }
 
-        function fillDemo(id, role) {
-            document.getElementById('usernameInput').value = id;
-            document.getElementById('passwordInput').value = 'atlasui2026demo';
-            if (role === 'student') setRole(document.querySelectorAll('.role-btn')[0], 'student');
-            if (role === 'parent') setRole(document.querySelectorAll('.role-btn')[1], 'parent');
-        }
-
         function handleLoginSubmit(e) {
             e.preventDefault();
-            // Redirect straight to portal.html
             window.location.href = 'portal.html';
         }
     </script>
